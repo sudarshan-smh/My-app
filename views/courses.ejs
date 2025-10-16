@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Courses</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        .course {
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #3498db;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .course:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+
+        .course h2 {
+            margin: 0 0 10px;
+            font-size: 1.3em;
+            color: #34495e;
+        }
+
+        .course p {
+            margin: 0;
+            font-size: 1em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Available Courses</h1>
+
+        <div class="course">
+            <h2>Web Development</h2>
+            <p>Learn HTML, CSS, JS, and React</p>
+        </div>
+
+        <div class="course">
+            <h2>Data Structures</h2>
+            <p>Master arrays, linked lists, trees</p>
+        </div>
+
+        <div class="course">
+            <h2>Database Systems</h2>
+            <p>Learn SQL and NoSQL</p>
+        </div>
+    </div>
+</body>
+</html>
